@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fusion-signage": {
+      "type": "http",
+      "url": "https://mcp.fusionsignage.com.au/mcp"
+    }
+  }
+}

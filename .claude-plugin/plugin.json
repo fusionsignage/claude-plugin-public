@@ -1,0 +1,15 @@
+{
+  "name": "fusion-signage",
+  "displayName": "Fusion Signage",
+  "version": "0.1.0",
+  "description": "Manage your digital signage from one neat place.",
+  "author": {
+    "name": "Fusion Signage",
+    "email": "support@fusionsignage.com.au",
+    "url": "https://fusionsignage.com.au"
+  },
+  "homepage": "https://fusionsignage.com.au",
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://fusionsignage.com.au/legal/privacy-policy",
+  "license": "MIT"
+}
