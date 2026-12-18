@@ -6,7 +6,26 @@ This plugin connects Claude to your Fusion Signage account, so you can check on 
 
 ## What you need
 
-A Fusion Signage account. The first time you use the plugin, Claude asks you to sign in through Fusion Signage. Claude can only see and change what your account is allowed to. Some features need a particular licence: schedules and screen groups need Advanced, and tags need Pro.
+A Fusion Signage account. The first time you use the plugin, Claude asks you to sign in through Fusion Signage. Some features need a particular licence. For example, schedules and screen groups need Advanced, and tags need Pro.
+
+## What Claude can do
+
+Claude can only see and change what your Fusion Signage account is allowed to.
+
+- Read: list and view your screens, media, playlists, schedules, folders, screen groups and tags, and get a screen's latest screenshot.
+- Upload media: send images, videos and other files you give Claude to your Fusion Signage media library.
+- Create and edit: add web pages and streams as media, make and edit playlists and schedules, and rename, move or tag items.
+- Publish: send a playlist or schedule to screens. This replaces what those screens are playing.
+- Send commands to screens: restart a screen, turn its display on or off, update its software or run other device commands.
+- Pair screens: link a new screen to your account.
+- Delete: remove media, playlists, schedules, folders, screens, screen groups and tags. Where your Claude app supports it, you're asked to confirm first.
+- Other companies: Claude can work in other companies only if your Fusion Signage account has been authorised to access them on the Fusion Signage platform.
+
+It can't take payments, and it can't change who has access to your account.
+
+## You stay in control
+
+When you sign in, you choose what Claude may do. By default it asks only to read, and you can untick any area, such as screens or media. You can also untick working in other companies, so it stays in your own company. It asks for more only when you ask it to change something, and you can say no. Whatever you allow, it can never do more than your own account can.
 
 ## Use it
 
@@ -17,7 +36,7 @@ Try requests like these:
 - "Make a playlist of the three newest images in the Promotions folder and put it on every screen tagged lobby."
 - "Show me a link to that playlist in the portal."
 
-In Claude apps that show interactive cards, a screen or playlist you ask about appears as a card, with the screen's latest screenshot. Claude asks you to confirm before anything that can't be undone, such as deleting a screen, playlist or media item.
+In Claude apps that show interactive cards, a screen or playlist you ask about appears as a card, with the screen's latest screenshot.
 
 ## Skills
 
